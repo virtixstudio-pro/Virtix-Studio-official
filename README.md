@@ -21,4 +21,4 @@ Operating on a hardware-agnostic philosophy. All systems are engineered directly
 ## Open Research & Collaboration
 We document our architecture, performance metrics, and build logs publicly. We welcome technical feedback, contributions, and high-impact partnerships.
 
-*Contact: persemaloba@gmail.com*
+*Contact: virtixstudio@gmail.com*
