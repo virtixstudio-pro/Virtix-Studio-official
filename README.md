@@ -1,24 +1,24 @@
-# Virtix Studio | Advanced R&D Lab
+# Virtix Studio | Advanced R&D Lab & AI Systems
 
-Engineering excellence from Lubumbashi, RDC.
+Engineering excellence from Lubumbashi, DRC.
 
-Virtix Studio is an experimental laboratory focused on low-level optimization and architectural efficiency in constrained computing environments. We do not just write code; we engineer solutions where resources are scarce and performance is the only metric that matters.
+Virtix Studio is an experimental laboratory focused on low-level optimization, native Android development, and on-device AI architectures. We build highly efficient systems, specialized mobile applications, and native runtimes designed to run under severe hardware constraints.
 
-## Core Technical Pillars
+## Featured Projects & Core Pillars
 
-* V-Script (VX) : Custom-built, fault-tolerant programming language.
-* Mobile Engine R&D : Shader optimization and high-fidelity rendering on limited ARM.
-* EM-Net : Logic-oriented AI reasoning framework.
+* **KruxAI**: Advanced mobile AI client optimized for local execution, dynamic media handling, and low-latency interaction.
+* **V-Script (VX)**: Custom fault-tolerant programming language and parser for rapid UI/logic execution.
+* **EM-Net**: Lightweight logic-oriented AI reasoning framework built for resource-constrained ARM platforms.
+* **Mobile Engine R&D**: Shader optimization, custom view rendering, and binary efficiency without heavy web dependencies.
 
 ## Engineering Environment
-Operating on a "Hardware-Agnostic" philosophy. Engineered for maximum performance across Android terminal environments, ensuring binary efficiency and minimal overhead.
+Operating on a hardware-agnostic philosophy. All systems are engineered directly in terminal and native environments (Termux, Java/C++, NDK), maximizing memory control and execution speed.
 
-## Status & Roadmap
-* V-Script: Alpha | Java/Custom Parser
-* 3D Engine: Research | GLSL/Shaders
-* EM-Net: Prototype | Algorithmic Logic
+## Latest Updates & News
+* **KruxAI Engine v1.0.8.5 Released**: Added dynamic media controls, local file/stream handling via native Android intents, and optimized profile system.
+* **V-Script Architecture**: Iterating on dynamic style inheritance and native system bindings.
 
-## Open Research
-Our source code, build logs, and architectural challenges are public.
+## Open Research & Collaboration
+We document our architecture, performance metrics, and build logs publicly. We welcome technical feedback, contributions, and high-impact partnerships.
 
 *Contact: persemaloba@gmail.com*
